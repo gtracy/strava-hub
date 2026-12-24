@@ -22,7 +22,7 @@
     "@aws-sdk/client-sqs": "^3.995.0",
     "@aws-sdk/client-ssm": "^3.980.0",
     "@aws-sdk/lib-dynamodb": "^3.980.0",
-    "axios": "^1.13.5",
+    "axios": "^1.22.0",
     "jsonwebtoken": "^9.0.3",
     "pino": "^9.6.0"
   },
